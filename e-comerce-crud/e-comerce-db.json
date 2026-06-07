@@ -1,0 +1,310 @@
+{
+  "categorias": [
+    {
+      "id": "1",
+      "nombre": "Electrónica",
+      "descripcion": "Dispositivos, gadgets y periféricos de computación"
+    },
+    {
+      "id": "2",
+      "nombre": "Ropa y Calzado",
+      "descripcion": "Prendas de vestir, calzado y accesorios de moda"
+    },
+    {
+      "id": "3",
+      "nombre": "Hogar y Cocina",
+      "descripcion": "Muebles, electrodomésticos y decoración"
+    },
+    {
+      "id": "4",
+      "nombre": "Deportes y Fitness",
+      "descripcion": "Equipamiento deportivo, suplementos y accesorios para ejercicio"
+    },
+    {
+      "id": "5",
+      "nombre": "Libros y Papelería",
+      "descripcion": "Novelas, libros técnicos y artículos de oficina"
+    }
+  ],
+  "productos": [
+    {
+      "nombre": "Teclado Mecánico Corsair",
+      "precio": 85.5,
+      "stock": 20,
+      "categoriaId": 1,
+      "id": "101"
+    },
+    {
+      "id": "102",
+      "nombre": "Monitor Gamer 24''",
+      "precio": 199.99,
+      "stock": 12,
+      "categoriaId": 1
+    },
+    {
+      "id": "103",
+      "nombre": "Ratón Inalámbrico Ergonómico",
+      "precio": 45,
+      "stock": 25,
+      "categoriaId": 1
+    },
+    {
+      "id": "104",
+      "nombre": "Auriculares con Cancelación de Ruido",
+      "precio": 120,
+      "stock": 15,
+      "categoriaId": 1
+    },
+    {
+      "id": "105",
+      "nombre": "Memoria USB-C 128GB",
+      "precio": 22.99,
+      "stock": 40,
+      "categoriaId": 1
+    },
+    {
+      "id": "201",
+      "nombre": "Sudadera Negra Oversize",
+      "precio": 35,
+      "stock": 50,
+      "categoriaId": 2
+    },
+    {
+      "id": "202",
+      "nombre": "Tenis Deportivos Running",
+      "precio": 79.99,
+      "stock": 15,
+      "categoriaId": 2
+    },
+    {
+      "id": "203",
+      "nombre": "Chaqueta de Mezclilla Azul",
+      "precio": 55,
+      "stock": 22,
+      "categoriaId": 2
+    },
+    {
+      "id": "204",
+      "nombre": "Pantalón Cargo Verde Oliva",
+      "precio": 42.5,
+      "stock": 30,
+      "categoriaId": 2
+    },
+    {
+      "id": "301",
+      "nombre": "Cafetera de Goteo Programable",
+      "precio": 49.99,
+      "stock": 8,
+      "categoriaId": 3
+    },
+    {
+      "id": "302",
+      "nombre": "Lámpara de Escritorio LED Inteligente",
+      "precio": 29.99,
+      "stock": 18,
+      "categoriaId": 3
+    },
+    {
+      "id": "303",
+      "nombre": "Juego de Cuchillos de Cocina (6 pzs)",
+      "precio": 65,
+      "stock": 10,
+      "categoriaId": 3
+    },
+    {
+      "id": "401",
+      "nombre": "Tapete de Yoga Antideslizante",
+      "precio": 25,
+      "stock": 35,
+      "categoriaId": 4
+    },
+    {
+      "id": "402",
+      "nombre": "Mancuernas Ajustables (Par 20kg)",
+      "precio": 149.99,
+      "stock": 6,
+      "categoriaId": 4
+    },
+    {
+      "id": "403",
+      "nombre": "Botella de Agua Térmica 1L",
+      "precio": 18.5,
+      "stock": 60,
+      "categoriaId": 4
+    },
+    {
+      "id": "501",
+      "nombre": "Libro: Introducción a los Algoritmos",
+      "precio": 45,
+      "stock": 14,
+      "categoriaId": 5
+    },
+    {
+      "id": "502",
+      "nombre": "Cuaderno de Notas de Piel A5",
+      "precio": 12.99,
+      "stock": 100,
+      "categoriaId": 5
+    },
+    {
+      "nombre": "Tabla de cortar",
+      "precio": 33,
+      "stock": 32,
+      "categoriaId": 3,
+      "id": "503"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "1",
+      "username": "alpha_coder",
+      "nombre": "Alejandro Silva",
+      "email": "alex.silva@ficticio.com",
+      "rol": "cliente",
+      "activo": true
+    },
+    {
+      "id": "2",
+      "username": "cyber_admin",
+      "nombre": "Beatriz Mendoza",
+      "email": "b.mendoza@ecommerce.com",
+      "rol": "administrador",
+      "activo": true
+    },
+    {
+      "id": "3",
+      "username": "sky_walker",
+      "nombre": "Carlos Torres",
+      "email": "carlos.t@ficticio.com",
+      "rol": "cliente",
+      "activo": true
+    },
+    {
+      "id": "4",
+      "username": "book_worm99",
+      "nombre": "Diana Palacios",
+      "email": "diana.99@ficticio.com",
+      "rol": "cliente",
+      "activo": true
+    },
+    {
+      "id": "5",
+      "username": "pixel_art",
+      "nombre": "Eduardo Gómez",
+      "email": "edu.gomez@ficticio.com",
+      "rol": "cliente",
+      "activo": false
+    },
+    {
+      "id": "6",
+      "username": "fit_life",
+      "nombre": "Gabriela Ríos",
+      "email": "gaby.rios@ficticio.com",
+      "rol": "cliente",
+      "activo": true
+    }
+  ],
+  "ordenes": [
+    {
+      "id": "ord-5001",
+      "usuarioId": 1,
+      "fecha": "2026-06-01T14:30:00Z",
+      "total": 130.5,
+      "estado": "entregado"
+    },
+    {
+      "id": "ord-5002",
+      "usuarioId": 3,
+      "fecha": "2026-06-03T09:15:00Z",
+      "total": 199.99,
+      "estado": "enviado"
+    },
+    {
+      "id": "ord-5003",
+      "usuarioId": 4,
+      "fecha": "2026-06-04T18:22:00Z",
+      "total": 57.99,
+      "estado": "entregado"
+    },
+    {
+      "id": "ord-5004",
+      "usuarioId": 6,
+      "fecha": "2026-06-05T11:05:00Z",
+      "total": 193.49,
+      "estado": "procesando"
+    },
+    {
+      "id": "ord-5005",
+      "usuarioId": 1,
+      "fecha": "2026-06-06T15:40:00Z",
+      "total": 142.99,
+      "estado": "pendiente"
+    }
+  ],
+  "orden_detalles": [
+    {
+      "id": "1",
+      "ordenId": "ord-5001",
+      "productoId": 101,
+      "cantidad": 1,
+      "precioUnitario": 85.5
+    },
+    {
+      "id": "2",
+      "ordenId": "ord-5001",
+      "productoId": 103,
+      "cantidad": 1,
+      "precioUnitario": 45
+    },
+    {
+      "id": "3",
+      "ordenId": "ord-5002",
+      "productoId": 102,
+      "cantidad": 1,
+      "precioUnitario": 199.99
+    },
+    {
+      "id": "4",
+      "ordenId": "ord-5003",
+      "productoId": 501,
+      "cantidad": 1,
+      "precioUnitario": 45
+    },
+    {
+      "id": "5",
+      "ordenId": "ord-5003",
+      "productoId": 502,
+      "cantidad": 1,
+      "precioUnitario": 12.99
+    },
+    {
+      "id": "6",
+      "ordenId": "ord-5004",
+      "productoId": 402,
+      "cantidad": 1,
+      "precioUnitario": 149.99
+    },
+    {
+      "id": "7",
+      "ordenId": "ord-5004",
+      "productoId": 403,
+      "cantidad": 2,
+      "precioUnitario": 18.5
+    },
+    {
+      "id": "8",
+      "ordenId": "ord-5005",
+      "productoId": 104,
+      "cantidad": 1,
+      "precioUnitario": 120
+    },
+    {
+      "id": "9",
+      "ordenId": "ord-5005",
+      "productoId": 105,
+      "cantidad": 1,
+      "precioUnitario": 22.99
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
